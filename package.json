@@ -1,13 +1,13 @@
 {
-  "name": "estoque-api",
+  "name": "estoque-pro",
   "version": "1.0.0",
-  "description": "",
+  "description": "Sistema de estoque full-stack com Node.js, Express e MySQL, com dashboard, relatórios, alertas e importação via CSV.",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
-  "author": "",
+  "author": "Ismael Moraes",
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
